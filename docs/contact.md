@@ -1,6 +1,6 @@
 # Contact us
 
-[Contact the Developer Experience team](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/731).
+[Contact the Developer Experience team](https://citz-do.atlassian.net/servicedesk/customer/portal/2/).
 
 
 Want to connect with other mobile developers? Join the Developer Community:
