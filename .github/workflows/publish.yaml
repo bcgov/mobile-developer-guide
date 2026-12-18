@@ -30,7 +30,7 @@ jobs:
           fetch-depth: 0
 
       - name: Build TechDocs
-        uses: bcgov/devhub-techdocs-publish@update-image
+        uses: bcgov/devhub-techdocs-publish@v0.2.2
         id: build_and_publish
         with:
           publish: 'true'
